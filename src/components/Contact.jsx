@@ -25,14 +25,11 @@ export default function Contact() {
 
         <div className="grid lg:grid-cols-2 gap-10">
           <div className="space-y-6">
-            <div className="rounded-2xl overflow-hidden h-56 bg-primary/10 flex items-center justify-center text-primary/50 dark:text-white/30">
-              خريطة الموقع
-            </div>
 
             {[
               [FaPhoneAlt, "اتصل بنا", "19555"],
               [FaEnvelope, "البريد الإلكتروني", "support@aikhedma.com"],
-              [FaMapMarkerAlt, "العنوان", "القاهرة، مصر"],
+              [FaMapMarkerAlt, "العنوان", "سوهاج، مصر"],
               [FaClock, "ساعات العمل", "يوميًا من ٨ صباحًا حتى ١٢ منتصف الليل"],
             ].map(([Icon, label, val]) => (
               <div key={label} className="flex items-center gap-4 bg-white dark:bg-[#0f1712] rounded-2xl p-4 shadow-card">
@@ -56,7 +53,7 @@ export default function Contact() {
           >
             <div className="grid sm:grid-cols-2 gap-4">
               <input required placeholder="الاسم" className="rounded-xl border border-primary/15 dark:border-white/10 bg-transparent px-4 py-3 outline-none focus:border-primary" />
-              <input required type="tel" placeholder="رقم الهاتف" className="rounded-xl border border-primary/15 dark:border-white/10 bg-transparent px-4 py-3 outline-none focus:border-primary" />
+              <input required type="tel" placeholder="رقم الهاتف" className="rounded-xl border border-primary/15 dark:border-white/10 bg-transparent px-4 py-3 text-right outline-none focus:border-primary" />
             </div>
             <input required type="email" placeholder="البريد الإلكتروني" className="w-full rounded-xl border border-primary/15 dark:border-white/10 bg-transparent px-4 py-3 outline-none focus:border-primary" />
             <textarea required rows={4} placeholder="رسالتك" className="w-full rounded-xl border border-primary/15 dark:border-white/10 bg-transparent px-4 py-3 outline-none focus:border-primary" />

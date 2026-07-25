@@ -14,7 +14,7 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="py-20 md:py-28 bg-mint/60 dark:bg-white/5">
+    <section id="contact" className="py-20 md:py-28 bg-white dark:bg-[#080a08]">
       <div className="max-w-7xl mx-auto px-5 md:px-8">
         <div className="text-center max-w-2xl mx-auto mb-14">
           <span className="text-primary dark:text-secondary font-semibold">تواصل معنا</span>
@@ -32,7 +32,7 @@ export default function Contact() {
               [FaMapMarkerAlt, "العنوان", "سوهاج، مصر"],
               [FaClock, "ساعات العمل", "يوميًا من ٨ صباحًا حتى ١٢ منتصف الليل"],
             ].map(([Icon, label, val]) => (
-              <div key={label} className="flex items-center gap-4 bg-white dark:bg-[#0f1712] rounded-2xl p-4 shadow-card">
+              <div key={label} className="flex items-center gap-4 bg-white dark:bg-[#111613] rounded-2xl p-4 shadow-card">
                 <span className="w-11 h-11 rounded-xl bg-primary/10 text-primary dark:text-secondary flex items-center justify-center">
                   <Icon />
                 </span>
@@ -49,7 +49,7 @@ export default function Contact() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             onSubmit={handleSubmit}
-            className="bg-white dark:bg-[#0f1712] rounded-3xl p-7 md:p-9 shadow-card space-y-4"
+            className="bg-white dark:bg-[#111613] rounded-3xl p-7 md:p-9 shadow-card space-y-4"
           >
             <div className="grid sm:grid-cols-2 gap-4">
               <input required placeholder="الاسم" className="rounded-xl border border-primary/15 dark:border-white/10 bg-transparent px-4 py-3 outline-none focus:border-primary" />

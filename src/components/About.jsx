@@ -18,7 +18,7 @@ const points = [
 
 export default function About() {
   return (
-    <section id="about" className="py-20 md:py-28 bg-white dark:bg-[#0f1712]">
+    <section id="about" className="py-20 md:py-28 bg-white dark:bg-[#080a08]">
       <div className="max-w-7xl mx-auto px-5 md:px-8 grid lg:grid-cols-2 gap-14 items-center">
         <motion.div
           initial={{ opacity: 0, x: -30 }}

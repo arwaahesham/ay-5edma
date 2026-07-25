@@ -7,7 +7,7 @@ export default function FAQ() {
   const [open, setOpen] = useState(0);
 
   return (
-    <section className="py-20 md:py-28 bg-white dark:bg-[#0f1712]">
+    <section className="py-20 md:py-28 bg-white dark:bg-[#080a08]">
       <div className="max-w-3xl mx-auto px-5 md:px-8">
         <div className="text-center mb-14">
           <span className="text-primary dark:text-secondary font-semibold">الأسئلة الشائعة</span>

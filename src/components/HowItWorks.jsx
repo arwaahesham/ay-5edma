@@ -11,7 +11,7 @@ const steps = [
 
 export default function HowItWorks() {
   return (
-    <section className="py-20 md:py-28 bg-white dark:bg-[#0f1712]">
+    <section className="py-20 md:py-28 bg-white dark:bg-[#080a08]">
       <div className="max-w-7xl mx-auto px-5 md:px-8">
         <div className="text-center max-w-2xl mx-auto mb-16">
           <span className="text-primary dark:text-secondary font-semibold">خطوات بسيطة</span>

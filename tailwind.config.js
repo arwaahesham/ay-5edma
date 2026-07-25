@@ -9,20 +9,20 @@ export default {
     extend: {
       colors: {
         primary: {
-          DEFAULT: "#2E7D32",
-          light: "#4CAF50",
-          dark: "#1B5E20",
+          DEFAULT: "#3CD099",
+          light: "#6eedc0",
+          dark: "#1fa070",
         },
-        secondary: "#4CAF50",
-        mint: "#F1FFF2",
-        ink: "#222222",
+        secondary: "#DF9F53",
+        mint: "#F4FDF6",
+        ink: "#1B241F",
       },
       fontFamily: {
         display: ["Cairo", "sans-serif"],
         body: ["IBM Plex Sans Arabic", "Cairo", "sans-serif"],
       },
       boxShadow: {
-        soft: "0 10px 30px -10px rgba(46,125,50,0.18)",
+        soft: "0 10px 30px -10px rgba(60,208,153,0.18)",
         card: "0 6px 20px -6px rgba(0,0,0,0.08)",
       },
       borderRadius: {

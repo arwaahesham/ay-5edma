@@ -8,11 +8,9 @@ import Button from "./Button.jsx";
 
 const links = [
   { to: "/", label: "الرئيسية" },
-  { to: "/#about", label: "من نحن" },
   { to: "/services", label: "الخدمات" },
-  { to: "/#why-us", label: "لماذا نحن" },
-  { to: "/#testimonials", label: "آراء العملاء" },
-  { to: "/#contact", label: "تواصل معنا" },
+  { to: "/#about", label: "عن الشركة" },
+  { to: "/#contact", label: "اتصل بنا" },
 ];
 
 export default function Navbar() {
@@ -42,12 +40,12 @@ export default function Navbar() {
     <header
       className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${
         scrolled
-          ? "bg-white/80 dark:bg-[#0f1712]/80 glass shadow-card"
+          ? "bg-white/80 dark:bg-[#080a08]/80 glass shadow-card"
           : "bg-transparent"
       }`}
     >
       <nav className="max-w-7xl mx-auto flex items-center justify-between px-5 md:px-8 h-16 md:h-20">
-        <Link to="/" className="flex items-center gap-2 font-display font-extrabold text-xl md:text-2xl text-primary dark:text-mint">
+        <Link to="/" className="flex items-center gap-2 font-display font-extrabold text-xl md:text-2xl text-primary-dark dark:text-primary">
            أي خدمة
         </Link>
 
@@ -66,9 +64,10 @@ export default function Navbar() {
               <li key={l.label}>
                 <NavLink
                   to={l.to}
+                  end={l.to === "/"}
                   className={({ isActive }) =>
-                    `hover:text-primary dark:hover:text-secondary transition-colors ${
-                      isActive ? "text-primary dark:text-secondary" : ""
+                    `hover:text-primary-dark dark:hover:text-primary transition-colors ${
+                      isActive ? "text-primary-dark dark:text-primary font-bold" : ""
                     }`
                   }
                 >
@@ -83,12 +82,11 @@ export default function Navbar() {
           <button
             onClick={toggleTheme}
             aria-label="تبديل الوضع الليلي"
-            className="w-10 h-10 rounded-full flex items-center justify-center bg-mint text-primary dark:bg-white/10 dark:text-mint transition-colors"
+            className="w-10 h-10 rounded-full flex items-center justify-center bg-mint text-primary-dark dark:bg-white/10 dark:text-mint transition-colors"
           >
             {theme === "dark" ? <FiSun /> : <FiMoon />}
           </button>
-          <Button variant="ghost" className="!px-4">تسجيل الدخول</Button>
-          <Button as={Link} to="/services">احجز خدمة</Button>
+          <Button className="!px-5 !py-2 font-bold">تسجيل الدخول</Button>
         </div>
 
         <div className="flex items-center gap-2 lg:hidden">
@@ -123,7 +121,7 @@ export default function Navbar() {
               animate={{ x: 0 }}
               exit={{ x: "100%" }}
               transition={{ type: "tween", duration: 0.3 }}
-              className="absolute top-0 right-0 h-full w-72 bg-white dark:bg-[#0f1712] p-6 flex flex-col gap-6"
+              className="absolute top-0 right-0 h-full w-72 bg-white dark:bg-[#080a08] p-6 flex flex-col gap-6"
               onClick={(e) => e.stopPropagation()}
             >
               <div className="flex items-center justify-between">
@@ -148,10 +146,7 @@ export default function Navbar() {
                 )}
               </ul>
               <div className="flex flex-col gap-3 mt-auto">
-                <Button variant="secondary">تسجيل الدخول</Button>
-                <Button as={Link} to="/services" onClick={() => setOpen(false)}>
-                  احجز خدمة
-                </Button>
+                <Button className="font-bold" onClick={() => setOpen(false)}>تسجيل الدخول</Button>
               </div>
             </motion.div>
           </motion.div>

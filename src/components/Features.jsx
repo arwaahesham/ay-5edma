@@ -31,7 +31,7 @@ export default function Features() {
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: i * 0.08 }}
               whileHover={{ y: -6 }}
-              className="bg-white dark:bg-[#0f1712] rounded-2xl p-7 shadow-card"
+              className="bg-white dark:bg-[#111613] rounded-2xl p-7 shadow-card"
             >
               <span className="w-14 h-14 rounded-2xl bg-primary/10 text-primary dark:text-secondary flex items-center justify-center text-2xl mb-5">
                 <Icon />

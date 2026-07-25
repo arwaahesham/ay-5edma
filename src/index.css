@@ -14,8 +14,8 @@ body {
 }
 
 .dark body {
-  background-color: #0f1712;
-  color: #eef5ee;
+  background-color: #080a08;
+  color: #ecf7f4;
 }
 
 h1, h2, h3, h4, .font-display {
@@ -27,23 +27,23 @@ h1, h2, h3, h4, .font-display {
   width: 10px;
 }
 ::-webkit-scrollbar-track {
-  background: #f1fff2;
+  background: #f4fdf6;
 }
 ::-webkit-scrollbar-thumb {
-  background: #4caf50;
+  background: #3cd099;
   border-radius: 10px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #2e7d32;
+  background: #2bb080;
 }
 
 .dark ::-webkit-scrollbar-track {
-  background: #14231a;
+  background: #0d120f;
 }
 
 /* Focus visibility */
 a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
-  outline: 2px solid #2e7d32;
+  outline: 2px solid #3cd099;
   outline-offset: 2px;
 }
 
@@ -62,15 +62,21 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 }
 
 .skeleton {
-  background: linear-gradient(90deg, #eef5ee 25%, #e2f2e3 37%, #eef5ee 63%);
+  background: linear-gradient(90deg, #ecf7f4 25%, #daf2eb 37%, #ecf7f4 63%);
   background-size: 400% 100%;
   animation: skeleton-loading 1.4s ease infinite;
 }
 .dark .skeleton {
-  background: linear-gradient(90deg, #16261b 25%, #1c3324 37%, #16261b 63%);
+  background: linear-gradient(90deg, #0d120f 25%, #151b18 37%, #0d120f 63%);
   background-size: 400% 100%;
 }
 @keyframes skeleton-loading {
   0% { background-position: 100% 50%; }
   100% { background-position: 0 50%; }
 }
+
+/* Swiper Pagination Style Override */
+.swiper-pagination-bullet-active {
+  background-color: #3cd099 !important;
+}
+

@@ -8,7 +8,7 @@ import "swiper/css/pagination";
 
 export default function Testimonials() {
   return (
-    <section id="testimonials" className="py-20 md:py-28 bg-mint/60 dark:bg-white/5">
+    <section id="testimonials" className="py-20 md:py-28 bg-white dark:bg-[#080a08]">
       <div className="max-w-7xl mx-auto px-5 md:px-8">
         <div className="text-center max-w-2xl mx-auto mb-14">
           <span className="text-primary dark:text-secondary font-semibold">آراء العملاء</span>
@@ -31,7 +31,7 @@ export default function Testimonials() {
         >
           {testimonials.map((t) => (
             <SwiperSlide key={t.id}>
-              <div className="bg-white dark:bg-[#0f1712] rounded-2xl p-7 shadow-card h-full flex flex-col">
+              <div className="bg-white dark:bg-[#111613] rounded-2xl p-7 shadow-card h-full flex flex-col">
                 <FaQuoteRight className="text-primary/20 text-3xl mb-4" />
                 <p className="text-ink/70 dark:text-white/70 mb-6 leading-relaxed grow">
                   {t.text}

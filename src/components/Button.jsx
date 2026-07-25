@@ -13,11 +13,11 @@ export default function Button({
 
   const variants = {
     primary:
-      "bg-primary text-white shadow-soft hover:bg-primary-dark hover:shadow-lg",
+      "bg-primary text-[#080a08] shadow-soft hover:opacity-95 hover:shadow-lg",
     secondary:
       "bg-mint text-primary-dark border border-primary/20 hover:bg-primary/10 dark:bg-white/5 dark:text-mint dark:border-white/10",
     outline:
-      "bg-transparent border-2 border-primary text-primary hover:bg-primary hover:text-white dark:text-mint dark:border-mint/40",
+      "bg-transparent border-2 border-primary text-primary hover:bg-primary hover:text-[#080a08] dark:text-primary dark:border-primary/45 dark:hover:bg-primary dark:hover:text-[#080a08]",
     ghost: "bg-transparent text-primary hover:bg-primary/10 dark:text-mint",
   };
 

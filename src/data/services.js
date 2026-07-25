@@ -14,7 +14,7 @@ export const categories = [
     title: "التنظيف",
     icon: FaBroom,
     image:
-      "https://images.unsplash.com/photo-1581578731548-c64695cc6952?q=80&w=1200&auto=format&fit=crop",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpzgzLWoPSs2gctL6hGLu-pruR2ZmquGyjCLb6Ctb6-w&s=10",
     description: "تنظيف منازل، شقق، سجاد وكنب بأحدث الأجهزة ومواد تعقيم آمنة.",
   },
   {
@@ -22,7 +22,7 @@ export const categories = [
     title: "التشطيبات والإصلاحات",
     icon: FaHardHat,
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRnu9l6xKwuJJSLmjDQgiCXxBwL1pcCbpvEv280yZEEQ&s=10",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGQAOHVJisArYMPafeNME432xNNlUdyAWidbAHnCGuEw&s=10",
     description: "جبس بورد، سيراميك، رخام، بلاط وحدادة بجودة تشطيب عالية.",
   },
   {
@@ -30,7 +30,7 @@ export const categories = [
     title: "الصيانة",
     icon: FaTools,
     image:
-      "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?q=80&w=1200&auto=format&fit=crop",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDK1Eqrw5kifnpNcfL9SyOK1yLZuo8luBtJTpZZn_BxQ&s=10",
     description: "سباكة، كهرباء، نجارة وتكييف على أيدي فنيين معتمدين.",
   },
   {
@@ -38,7 +38,7 @@ export const categories = [
     title: "نقل العفش",
     icon: FaTruck,
     image:
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1200&auto=format&fit=crop",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToTpUy8cn4Kly0wuoVLHvAoOByBPwpT2RgY_fkke3YXA&s=10",
     description: "نقل وتغليف وفك وتركيب أثاث بأمان تام وسيارات مجهزة.",
   },
   {
@@ -46,7 +46,7 @@ export const categories = [
     title: "الأمن والحماية",
     icon: FaShieldAlt,
     image:
-      "https://images.unsplash.com/photo-1557597774-9d273605dfa9?q=80&w=1200&auto=format&fit=crop",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpCrL1JrG1Vo4tx36IJT_ngQ6j4bze7RkA69-3hA4hag&s=10",
     description: "تركيب كاميرات، إنتركم وأنظمة إنذار لحماية منزلك.",
   },
   {
@@ -54,7 +54,7 @@ export const categories = [
     title: "الخدمات اليومية",
     icon: FaHeart,
     image:
-      "https://smartcare-eg.com/wp-content/uploads/2025/08/%D9%85%D9%85%D8%B1%D8%B6%D8%A9-%D9%85%D9%86%D8%B2%D9%84%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.webp",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-WzRvXN_lgwaQJ9-Ekodz46hXDuN0W9Dlm9stKk-nhw&s=10",
     description: "رعاية كبار السن والأطفال بخبرة وثقة كاملة.",
   },
   {
@@ -69,7 +69,7 @@ export const categories = [
 
 export const services = [
   // Cleaning
-  { id: "cl-1", categorySlug: "cleaning", title: "تنظيف منازل", description: "تنظيف شامل لجميع غرف المنزل بأحدث المعدات.", price: 250, duration: "٣ ساعات", image: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?q=80&w=800&auto=format&fit=crop" },
+  { id: "cl-1", categorySlug: "cleaning", title: "تنظيف منازل", description: "تنظيف شامل لجميع غرف المنزل بأحدث المعدات.", price: 250, duration: "٣ ساعات", image:       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpzgzLWoPSs2gctL6hGLu-pruR2ZmquGyjCLb6Ctb6-w&s=10",},
   { id: "cl-2", categorySlug: "cleaning", title: "تنظيف شقق بعد التشطيب", description: "إزالة الغبار والمخلفات بعد أعمال البناء والتشطيب.", price: 400, duration: "٥ ساعات", image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ29hqizG9VQWuiken3OfjPbUeLX2Qw2p6GPTjPaMEN4Q&s=10" },
   { id: "cl-3", categorySlug: "cleaning", title: "تنظيف السجاد", description: "غسيل وتعقيم السجاد بالبخار لإزالة البقع والروائح.", price: 150, duration: "١ ساعة", image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUyvyRIRLoMokQzRO5PoU7uaUdrfS6bpHckS5DsWdU6g&s=10" },
   { id: "cl-4", categorySlug: "cleaning", title: "تنظيف الكنب والمفروشات", description: "تنظيف عميق للكنب والمفروشات بمواد آمنة على الأطفال.", price: 180, duration: "٢ ساعة", image: "https://images.unsplash.com/photo-1550254478-ead40cc54513?q=80&w=800&auto=format&fit=crop" },
@@ -79,7 +79,7 @@ export const services = [
   { id: "cl-8", categorySlug: "cleaning", title: "تلميع الرخام", description: "جلي وتلميع الرخام لإعادة بريقه الأصلي.", price: 300, duration: "٤ ساعات", image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS96ZIK7YS_Nu8xGGO3kyb-Gyz0bEFB2_9IZhEAPwteFQ&s=10" },
 
   // Finishing
-  { id: "fn-1", categorySlug: "finishing", title: "جبس بورد", description: "تصميم وتركيب أسقف وحوائط الجبس بورد بدقة.", price: 500, duration: "يوم كامل", image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp7RZDq6q4Bwb70BTZIWZvwFGGOg1YrvscRO97aPC0-Q&s=10https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_Ej2xV1djxtRSNLRZ-CKcwwMqKPII0zWPm6Gi4W0Zpg&s=10" },
+  { id: "fn-1", categorySlug: "finishing", title: "جبس بورد", description: "تصميم وتركيب أسقف وحوائط الجبس بورد بدقة.", price: 500, duration: "يوم كامل", image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_Ej2xV1djxtRSNLRZ-CKcwwMqKPII0zWPm6Gi4W0Zpg&s=10" },
   { id: "fn-2", categorySlug: "finishing", title: "سيراميك", description: "تركيب سيراميك الأرضيات والحوائط بجودة عالية.", price: 450, duration: "يوم كامل", image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuSEP4crso27cK7rPQiAMtxrcvRRJOMYVCNtH4IwVpLw&s=10" },
   { id: "fn-3", categorySlug: "finishing", title: "رخام", description: "تركيب وتلميع الرخام الطبيعي والصناعي.", price: 600, duration: "يوم كامل", image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXz0zpH7gCvphrgpQmi8_0Xn099zi3QnJsCNXgictQ5A&s=10" },
   { id: "fn-4", categorySlug: "finishing", title: "بلاط", description: "تركيب بلاط الأرضيات الداخلية والخارجية.", price: 400, duration: "يوم كامل", image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTumS2Fxx1bZ12HFj9pWSkhcIZejxhtsxmI0Hme-PRjg&s=10" },
@@ -105,7 +105,7 @@ export const services = [
   { id: "mv-4", categorySlug: "moving", title: "ونش", description: "خدمة ونش لرفع العفش للطوابق العليا.", price: 300, duration: "٢ ساعة", image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLd8PtnL4RPIBhRLlz8QR29mhU70gfgnbgw9DChW45Hg&s=10" },
 
   // Security
-  { id: "sc-1", categorySlug: "security", title: "تركيب كاميرات", description: "تركيب كاميرات مراقبة داخلية وخارجية.", price: 450, duration: "٣ ساعات", image: "https://images.unsplash.com/photo-1557597774-9d273605dfa9?q=80&w=800&auto=format&fit=crop" },
+  { id: "sc-1", categorySlug: "security", title: "تركيب كاميرات", description: "تركيب كاميرات مراقبة داخلية وخارجية.", price: 450, duration: "٣ ساعات", image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpCrL1JrG1Vo4tx36IJT_ngQ6j4bze7RkA69-3hA4hag&s=10" },
   { id: "sc-2", categorySlug: "security", title: "تركيب إنتركم", description: "تركيب أنظمة إنتركم صوت وصورة.", price: 350, duration: "٢ ساعة", image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReZFmLbJ5iVOrn8uzcUGB-DW9NSIcEnbgqNtedAMA-RQ&s=10" },
   { id: "sc-3", categorySlug: "security", title: "تركيب إنذار", description: "تركيب أنظمة إنذار ضد السرقة والحريق.", price: 400, duration: "٢.٥ ساعة", image: "https://images.unsplash.com/photo-1595079676601-f1adf5be5dee?q=80&w=800&auto=format&fit=crop" },
   { id: "sc-4", categorySlug: "security", title: "حلول Security", description: "استشارات وتركيب حلول أمنية متكاملة للمنازل.", price: 500, duration: "نصف يوم", image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrunG62Ug10Gpxtvi9ED3BXr3hHKljcnqKWpleaYYSKg&s=10" },
@@ -148,5 +148,5 @@ export const paymentMethods = [
   { id: "visa", title: "Visa / Mastercard" },
   { id: "apple", title: "Apple Pay" },
   { id: "fawry", title: "فوري" },
-  { id: "wallet", title: "المحفظة الإلكترونية"},
+  { id: "wallet", title: "المحفظة الإلكترونية" },
 ];

@@ -8,6 +8,7 @@ import ScrollToTop from "./components/ScrollToTop.jsx";
 
 import Home from "./pages/Home.jsx";
 import Services from "./pages/Services.jsx";
+import Booking from "./pages/Booking.jsx";
 
 function PageWrapper({ children }) {
   return (
@@ -26,7 +27,7 @@ export default function App() {
   const location = useLocation();
 
   return (
-    <div className="font-body min-h-screen flex flex-col bg-white dark:bg-[#0f1712]">
+    <div className="font-body min-h-screen flex flex-col bg-white dark:bg-[#080a08]">
       <ScrollToTop />
       <Navbar />
       <main className="flex-1">
@@ -34,6 +35,7 @@ export default function App() {
           <Routes location={location} key={location.pathname}>
             <Route path="/" element={<PageWrapper><Home /></PageWrapper>} />
             <Route path="/services" element={<PageWrapper><Services /></PageWrapper>} />
+            <Route path="/booking" element={<PageWrapper><Booking /></PageWrapper>} />
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
         </AnimatePresence>
